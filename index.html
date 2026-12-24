@@ -29,6 +29,7 @@
   dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 22px 28px; margin: 0; padding-top: 18px; border-top: 1px solid var(--line); }
   dt { font-weight: 700; }
   dd { margin: 4px 0 0; color: var(--dim); font-size: 15px; }
+  .get + .with { margin: -8px 0 18px; font-size: 14px; }
   .guide { display: block; margin: 0 0 36px; padding: 18px 24px; border: 1px solid var(--line); border-radius: 14px; background: var(--card); color: var(--text); text-decoration: none; }
   .guide:hover, .guide:focus-visible { border-color: var(--act); }
   .guide span { display: block; color: var(--dim); font-size: 15px; }
@@ -43,6 +44,7 @@
       <h2>Windows</h2>
       <p>Windows 10 or 11, Premiere Pro 2022 or newer</p>
       <a class="get" href="https://github.com/ashishlimbu/aveng-download/releases/latest/download/Aveng-Setup.exe">Download for Windows</a>
+      <p class="with">You get the installer and the guide (PDF). If the browser asks to download several files, press <b>Allow</b>.</p>
       <ol>
         <li>Open the file and press <b>Install</b>.</li>
         <li>If Windows shows “Windows protected your PC”, press <b>More info</b>, then <b>Run anyway</b>.</li>
@@ -53,6 +55,7 @@
       <h2>Mac</h2>
       <p>Apple chip (M1 or newer), macOS 14 or newer, Premiere Pro 2022 or newer</p>
       <a class="get" href="https://github.com/ashishlimbu/aveng-download/releases/latest/download/Aveng-Setup.dmg">Download for Mac</a>
+      <p class="with">You get the installer and the guide (PDF). If the browser asks to download several files, press <b>Allow</b>.</p>
       <ol>
         <li>Open the file and double-click <b>Install Aveng</b>.</li>
         <li>If the Mac blocks it, open <b>System Settings &gt; Privacy &amp; Security</b> and press <b>Open Anyway</b>.</li>
@@ -60,7 +63,7 @@
       </ol>
     </section>
   </div>
-  <a class="guide" href="Aveng-Guide.pdf" download><b>Download the guide (PDF)</b><span>How to install it, a first video step by step, and what every tool does.</span></a>
+  <a class="guide" href="Aveng-Guide.pdf" download><b>Only the guide (PDF)</b><span>How to install it, a first video step by step, and what every tool does.</span></a>
   <img src="home.png" alt="The Aveng panel, showing its home page with all tools">
   <h2 class="big">What it does</h2>
   <p>Tools that change clips work in the sequence you have open, and undo (Ctrl+Z, or Cmd+Z on a Mac) takes them back.</p>
@@ -122,6 +125,8 @@
   // The green one is for the computer the page is open on. Phones get none.
   const on = navigator.userAgent, mine = /Windows/.test(on) ? "windows" : /Macintosh/.test(on) && navigator.maxTouchPoints < 2 ? "mac" : "";
   if (mine) document.getElementById(mine).classList.add("yours");
+  // One click brings the installer (the link itself) and the guide.
+  for (const get of document.querySelectorAll("a.get")) get.addEventListener("click", () => document.querySelector("a.guide").click());
 </script>
 </body>
 </html>
