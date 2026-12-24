@@ -24,12 +24,17 @@
   ol { margin: 0; padding-left: 20px; font-size: 15px; }
   li + li { margin-top: 8px; }
   img { display: block; width: 420px; max-width: 100%; margin: 0 auto; border: 1px solid var(--line); border-radius: 14px; }
+  .big { margin: 64px 0 0; font-size: 32px; }
+  h3 { margin: 40px 0 14px; font-size: 21px; }
+  dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 22px 28px; margin: 0; padding-top: 18px; border-top: 1px solid var(--line); }
+  dt { font-weight: 700; }
+  dd { margin: 4px 0 0; color: var(--dim); font-size: 15px; }
 </style>
 </head>
 <body>
 <main>
   <h1>Aveng</h1>
-  <p>A panel for Premiere Pro: it syncs your cameras, makes the rough cut, and does captions, zooms and clean voice. Your footage stays on your computer.</p>
+  <p>A panel for Premiere Pro: it syncs your cameras, makes the rough cut, and does captions, zooms, clean voice and more. Your footage stays on your computer.</p>
   <div class="two">
     <section id="windows">
       <h2>Windows</h2>
@@ -53,6 +58,61 @@
     </section>
   </div>
   <img src="home.png" alt="The Aveng panel, showing its home page with all tools">
+  <h2 class="big">What it does</h2>
+  <p>Tools that change clips work in the sequence you have open, and undo (Ctrl+Z, or Cmd+Z on a Mac) takes them back.</p>
+  <h3>Edit faster</h3>
+  <dl>
+    <div><dt>Sync</dt><dd>Lines up all your cameras and the separate sound recording by listening to them. Any number of cameras.</dd></div>
+    <div><dt>Auto cut</dt><dd>Finds pauses, breaths, ums, false starts and repeated lines in a Spanish talking video. You see each cut with its reason, and switch it on or off before anything happens. It cuts in a copy of your sequence.</dd></div>
+    <div><dt>Close gaps</dt><dd>Moves everything together after the cut, when you say so.</dd></div>
+    <div><dt>Constant Power</dt><dd>Puts Premiere’s own soft sound transition on every sound cut, so cuts do not click.</dd></div>
+    <div><dt>Cameras</dt><dd>One person, several cameras: changes the angle at the cuts, at a calm, normal or fast pace.</dd></div>
+    <div><dt>Podcast</dt><dd>Several people: shows the camera of whoever is talking, a wide shot when several talk, or two cameras side by side.</dd></div>
+  </dl>
+  <h3>Captions and text</h3>
+  <dl>
+    <div><dt>Captions</dt><dd>Writes down what is said in 45 languages, as text you can edit in Premiere. Correct words, set font, size and colours.</dd></div>
+    <div><dt>Animated text</dt><dd>Uses your own After Effects caption templates (.mogrt), and changes captions that are already there.</dd></div>
+    <div><dt>Translate</dt><dd>Turns the captions into another language.</dd></div>
+    <div><dt>Bad words</dt><dd>Finds swear words and silences or beeps only those.</dd></div>
+    <div><dt>Chapters and roadmap</dt><dd>Marks where the subject changes, with a list to paste into YouTube, and shows how the video is built: opening, problem, steps, offer.</dd></div>
+  </dl>
+  <h3>Sound</h3>
+  <dl>
+    <div><dt>Clean voice</dt><dd>Takes out noise and echo, warms the voice and evens out the loudness, with Premiere’s own effects, so you can change every setting.</dd></div>
+    <div><dt>Library</dt><dd>Your own folders of sounds, music and clips, with a wave you can click to listen, and one button to add.</dd></div>
+  </dl>
+  <h3>Picture and movement</h3>
+  <dl>
+    <div><dt>Zooms</dt><dd>A smooth zoom in or out on the selected clip, or on every other shot.</dd></div>
+    <div><dt>Graphs</dt><dd>Makes movement start and stop smoothly, bounce or spring. Shape the curve yourself or pick one.</dd></div>
+    <div><dt>Tracker</dt><dd>Follows a thing in the picture and pins a title, logo or screen to it. Also steadies shaky video.</dd></div>
+    <div><dt>Background</dt><dd>Cuts a person or thing out of its background, without a green screen.</dd></div>
+    <div><dt>Resize</dt><dd>Makes a vertical, portrait, square or wide version.</dd></div>
+    <div><dt>Safe zones</dt><dd>Shows what TikTok, Reels and Shorts cover on the screen.</dd></div>
+    <div><dt>Colours</dt><dd>Palettes and gradients, your own too. One click puts them on the timeline.</dd></div>
+  </dl>
+  <h3>Everyday shortcuts</h3>
+  <dl>
+    <div><dt>Copy, Paste, Fit, Reset</dt><dd>Copies the whole look of a clip to others, fits the picture to the frame, or puts it back as it was.</dd></div>
+    <div><dt>Remove attributes</dt><dd>Shows what is applied to the selected clip. Click what should go.</dd></div>
+    <div><dt>Quick effects</dt><dd>Effects as buttons, and your own presets.</dd></div>
+    <div><dt>Align and Anchor</dt><dd>Moves clips or their anchor point to a side, a corner or the middle.</dd></div>
+    <div><dt>Nest and Unnest</dt><dd>Packs clips into one, and takes them out again.</dd></div>
+    <div><dt>Layer control</dt><dd>Spreads clips over tracks like stairs, and freezes a frame.</dd></div>
+    <div><dt>Copy Pasta</dt><dd>Puts a copied image or file straight on the timeline.</dd></div>
+  </dl>
+  <h3>Project and files</h3>
+  <dl>
+    <div><dt>Organize</dt><dd>Sorts the project into Footage, Sequences and Assets. One click puts everything back.</dd></div>
+    <div><dt>QC check</dt><dd>Marks black gaps, very short clips and missing files before you export.</dd></div>
+    <div><dt>Find media</dt><dd>Free videos, pictures, sounds and icons, with a list of the credits.</dd></div>
+    <div><dt>Download</dt><dd>Saves a video or its sound from a link, whole or only a part. Only take what is yours or free to use.</dd></div>
+    <div><dt>Media cache</dt><dd>Deletes Premiere’s old cache files while Premiere stays open.</dd></div>
+    <div><dt>Auto-save</dt><dd>Saves the project on a timer.</dd></div>
+    <div><dt>Notes</dt><dd>A notepad and a to-do list.</dd></div>
+    <div><dt>Claude</dt><dd>Lets the Claude assistant work in your open project. You can switch it off.</dd></div>
+  </dl>
 </main>
 <script>
   // The green one is for the computer the page is open on. Phones get none.
