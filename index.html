@@ -29,6 +29,9 @@
   dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 22px 28px; margin: 0; padding-top: 18px; border-top: 1px solid var(--line); }
   dt { font-weight: 700; }
   dd { margin: 4px 0 0; color: var(--dim); font-size: 15px; }
+  .guide { display: block; margin: 0 0 36px; padding: 18px 24px; border: 1px solid var(--line); border-radius: 14px; background: var(--card); color: var(--text); text-decoration: none; }
+  .guide:hover, .guide:focus-visible { border-color: var(--act); }
+  .guide span { display: block; color: var(--dim); font-size: 15px; }
 </style>
 </head>
 <body>
@@ -57,6 +60,7 @@
       </ol>
     </section>
   </div>
+  <a class="guide" href="Aveng-Guide.pdf" download><b>Download the guide (PDF)</b><span>How to install it, a first video step by step, and what every tool does.</span></a>
   <img src="home.png" alt="The Aveng panel, showing its home page with all tools">
   <h2 class="big">What it does</h2>
   <p>Tools that change clips work in the sequence you have open, and undo (Ctrl+Z, or Cmd+Z on a Mac) takes them back.</p>
