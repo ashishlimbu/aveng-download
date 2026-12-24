@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Download Aveng for Premiere Pro</title>
+<style>
+  :root { color-scheme: dark; --bg: #070b14; --card: #0e1526; --line: #223050; --text: #f0f4fb; --dim: #a3b0ca; --act: #2f7bff; --go: #00e676; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.55 "Segoe UI", -apple-system, sans-serif; }
+  main { max-width: 860px; margin: 0 auto; padding: 56px 20px; }
+  h1 { margin: 0; font-size: 44px; line-height: 1.1; }
+  main > p { max-width: 58ch; color: var(--dim); }
+  .two { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 20px; margin: 36px 0; }
+  section { padding: 24px; background: var(--card); border: 1px solid var(--line); border-radius: 14px; }
+  section.yours { border-color: var(--go); }
+  h2 { margin: 0 0 4px; font-size: 22px; }
+  section p { margin: 0; color: var(--dim); font-size: 15px; }
+  a.get { display: block; margin: 20px 0; padding: 15px; border-radius: 10px; background: var(--act); color: #fff; font-weight: 700; text-align: center; text-decoration: none; }
+  .yours a.get { background: var(--go); color: #04130b; }
+  a.get:hover { filter: brightness(1.1); }
+  a.get:focus-visible { outline: 3px solid var(--text); outline-offset: 3px; }
+  ol { margin: 0; padding-left: 20px; font-size: 15px; }
+  li + li { margin-top: 8px; }
+  img { display: block; width: 420px; max-width: 100%; margin: 0 auto; border: 1px solid var(--line); border-radius: 14px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Aveng</h1>
+  <p>A panel for Premiere Pro: it syncs your cameras, makes the rough cut, and does captions, zooms and clean voice. Your footage stays on your computer.</p>
+  <div class="two">
+    <section id="windows">
+      <h2>Windows</h2>
+      <p>Windows 10 or 11, Premiere Pro 2022 or newer</p>
+      <a class="get" href="https://github.com/ashishlimbu/aveng-download/releases/latest/download/Aveng-Setup.exe">Download for Windows</a>
+      <ol>
+        <li>Open the file and press <b>Install</b>.</li>
+        <li>If Windows shows “Windows protected your PC”, press <b>More info</b>, then <b>Run anyway</b>.</li>
+        <li>Restart Premiere Pro and open <b>Window &gt; Extensions &gt; Aveng</b>.</li>
+      </ol>
+    </section>
+    <section id="mac">
+      <h2>Mac</h2>
+      <p>Apple chip (M1 or newer), macOS 14 or newer, Premiere Pro 2022 or newer</p>
+      <a class="get" aria-disabled="true" style="background:var(--line);color:var(--text)">Mac version coming soon</a>
+      <ol>
+        <li>Open the file and double-click <b>Install Aveng</b>.</li>
+        <li>If the Mac blocks it, open <b>System Settings &gt; Privacy &amp; Security</b> and press <b>Open Anyway</b>.</li>
+        <li>Restart Premiere Pro and open <b>Window &gt; Extensions &gt; Aveng</b>.</li>
+      </ol>
+    </section>
+  </div>
+  <img src="home.png" alt="The Aveng panel, showing its home page with all tools">
+</main>
+<script>
+  // The green one is for the computer the page is open on. Phones get none.
+  const on = navigator.userAgent, mine = /Windows/.test(on) ? "windows" : /Macintosh/.test(on) && navigator.maxTouchPoints < 2 ? "mac" : "";
+  if (mine) document.getElementById(mine).classList.add("yours");
+</script>
+</body>
+</html>

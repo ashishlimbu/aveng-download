@@ -1,0 +1,21 @@
+# The installers arrive in pieces on the branch "files" (git takes no file over 100 MB). This joins them, checks them, and puts them in the release.
+name: Release
+on:
+  push:
+    branches: [files]
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          for f in $(ls *.part00 | sed 's/.part00//'); do cat $f.part* > $f; done
+          sha256sum -c sums.txt
+          gh release view v1.0 || gh release create v1.0 --target main --title "Aveng" --notes "Aveng-Setup.exe is for Windows, Aveng-Setup.dmg for Mac (Apple chip)."
+          gh release upload v1.0 $(cut -c67- sums.txt) --clobber
+          gh api -X DELETE "repos/$GH_REPO/git/refs/heads/files"
